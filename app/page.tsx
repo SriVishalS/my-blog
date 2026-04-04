@@ -10,7 +10,7 @@ type Post = {
 
 async function getPosts() {
   try {
-    const res = await fetch('http://localhost:3000/api/posts')
+    const res = await fetch('https://my-blog-cms-production.up.railway.app/api/posts')
     if (!res.ok) return []
     const data = await res.json()
     return data.docs as Post[]

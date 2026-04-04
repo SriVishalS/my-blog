@@ -6,12 +6,12 @@ type Post = {
   slug: string
   summary: string
   publishedDate: string
-  content: any
+ 
 }
 
 async function getPost(slug: string) {
   const res = await fetch(
-    `http://localhost:3000/api/posts?where[slug][equals]=${slug}`
+    `https://my-blog-cms-production.up.railway.app/api/posts?where[slug][equals]=${slug}`
   )
   const data = await res.json()
   return data.docs[0] as Post

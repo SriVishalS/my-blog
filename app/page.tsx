@@ -16,7 +16,7 @@ async function getPosts() {
     return data.docs as Post[]
   } catch (error) {
     return []
-  }
+  }   
 }
 
 export default async function HomePage() {
